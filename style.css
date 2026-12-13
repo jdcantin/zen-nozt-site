@@ -116,3 +116,6 @@ dl.glossary dd { margin: 0.2em 0 0; color: #4a4130; }
 .nl-body{margin:2rem 0}
 
 .site-footer .affil{font-size:.85rem;opacity:.85;margin:0 0 .5rem}
+
+.donate-link{font-size:.85rem;margin:0 0 .6rem}
+.nl-line input[type=email]{min-width:260px}
