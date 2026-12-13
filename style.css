@@ -109,3 +109,8 @@ dl.glossary dd { margin: 0.2em 0 0; color: #4a4130; }
 .sub-compact form{display:flex;gap:.5rem;flex-wrap:wrap}
 .sub-compact input[type=email]{flex:1;min-width:200px;padding:.45em .6em;border:1px solid #ccc;border-radius:3px}
 .sub-compact button{padding:.45em 1em;border:0;border-radius:3px;background:#444;color:#fff;cursor:pointer}
+
+.nl-line{display:flex;gap:.5rem;justify-content:center;align-items:center;flex-wrap:wrap;margin:0 0 .9rem;font-size:.9rem}
+.nl-line input[type=email]{min-width:210px;padding:.35em .6em;border:1px solid #ccc;border-radius:3px}
+.nl-line button{padding:.35em .9em;border:0;border-radius:3px;background:#666;color:#fff;cursor:pointer}
+.nl-body{margin:2rem 0}
