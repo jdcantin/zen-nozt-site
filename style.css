@@ -119,3 +119,9 @@ dl.glossary dd { margin: 0.2em 0 0; color: #4a4130; }
 
 .donate-link{font-size:.85rem;margin:0 0 .6rem}
 .nl-line input[type=email]{min-width:260px}
+
+.schedule-table{width:100%;border-collapse:collapse;margin:1.2em 0 1.8em}
+.schedule-table td{padding:1em .8em;border-bottom:1px solid #e6dcc8;vertical-align:top;line-height:1.5}
+.schedule-table td:first-child{width:11em;white-space:nowrap;font-weight:600;color:var(--accent)}
+.schedule-table tr:first-child td{border-top:1px solid #e6dcc8}
+@media(max-width:600px){.schedule-table td{display:block;width:auto!important;white-space:normal;padding:.3em 0}.schedule-table td:first-child{padding-top:1em}.schedule-table tr td:last-child{border-bottom:1px solid #e6dcc8;padding-bottom:1em}.schedule-table td:first-child{border:0}}
