@@ -99,3 +99,13 @@ dl.glossary dd { margin: 0.2em 0 0; color: #4a4130; }
 .card-row-lg .card { padding: 28px 24px; }
 .card-row-lg .card .card-title { font-size: 1.05rem; }
 .card-row-lg .card .card-desc { font-size: 0.95rem; margin-top: 6px; }
+
+.social-icons{display:flex;gap:1.1rem;justify-content:center;margin:0 0 .8rem}
+.social-icons a{color:#999;opacity:.7;transition:opacity .2s,color .2s}
+.social-icons a:hover{opacity:1;color:#555}
+.sub-compact{border-top:1px solid #e5e5e5;border-bottom:1px solid #e5e5e5;margin:1.5em 0;padding:.9em 0}
+.sub-compact h3{margin:0 0 .2em;font-size:1.05rem}
+.sub-compact p{margin:0 0 .5em;font-size:.95rem}
+.sub-compact form{display:flex;gap:.5rem;flex-wrap:wrap}
+.sub-compact input[type=email]{flex:1;min-width:200px;padding:.45em .6em;border:1px solid #ccc;border-radius:3px}
+.sub-compact button{padding:.45em 1em;border:0;border-radius:3px;background:#444;color:#fff;cursor:pointer}
