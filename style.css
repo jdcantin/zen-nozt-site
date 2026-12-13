@@ -125,3 +125,11 @@ dl.glossary dd { margin: 0.2em 0 0; color: #4a4130; }
 .schedule-table td:first-child{width:11em;white-space:nowrap;font-weight:600;color:var(--accent)}
 .schedule-table tr:first-child td{border-top:1px solid #e6dcc8}
 @media(max-width:600px){.schedule-table td{display:block;width:auto!important;white-space:normal;padding:.3em 0}.schedule-table td:first-child{padding-top:1em}.schedule-table tr td:last-child{border-bottom:1px solid #e6dcc8;padding-bottom:1em}.schedule-table td:first-child{border:0}}
+
+.fulltext{margin:.8em 0}
+.fulltext summary{cursor:pointer;font-weight:600;color:var(--accent);padding:.5em 0}
+.fulltext-body{max-width:42em;padding:.5em 0 1em;line-height:1.7}
+.fulltext-body p{margin:0 0 1em}
+.fulltext-body .vnum{font-size:.8rem;color:#9a8a74;margin:1.2em 0 .2em;letter-spacing:.05em}
+.fulltext-body hr{width:70%;margin:1.5em 0;border:0;border-top:1px solid #e6dcc8}
+.fulltext-body sup{font-size:.7em}
