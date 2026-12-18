@@ -133,3 +133,9 @@ dl.glossary dd { margin: 0.2em 0 0; color: #4a4130; }
 .fulltext-body .vnum{font-size:.8rem;color:#9a8a74;margin:1.2em 0 .2em;letter-spacing:.05em}
 .fulltext-body hr{width:70%;margin:1.5em 0;border:0;border-top:1px solid #e6dcc8}
 .fulltext-body sup{font-size:.7em}
+
+/* Sister-site strip */
+.sister-strip{background:#1f1f1f;color:#ddd;font-size:.8rem;text-align:center;padding:.4rem .5rem;letter-spacing:.04em}
+.sister-strip a{color:#ddd;text-decoration:none;margin:0 .9rem}
+.sister-strip a:hover{text-decoration:underline}
+.sister-strip a.here{color:#fff;font-weight:700}
